@@ -1,0 +1,35 @@
+# DocGen AI 配置文件
+
+project:
+  name: docgen-ai
+  description: 从代码库自动生成技术文档的 AI 工具
+  version: 0.1.0
+
+# LLM 配置
+provider: dashscope  # dashscope 或 openai
+model: qwen-plus     # 模型名称
+language: zh-CN      # 文档语言
+
+# 输出配置
+output_dir: ./docs
+
+# 排除路径
+exclude:
+  - "*/tests/*"
+  - "*/node_modules/*"
+  - "*/.git/*"
+  - "*/__pycache__/*"
+  - "*/.venv/*"
+  - "*/venv/*"
+  - "*.min.js"
+  - "*.pyc"
+
+# 生成配置
+generate:
+  types:
+    - readme
+    - api
+    - examples
+  max_elements: 100    # 最多处理的代码元素数量
+  max_tokens: 4096     # 最大 token 数
+  temperature: 0.7     # 生成温度
