@@ -16,12 +16,12 @@ requirements = [r.strip() for r in requirements if r.strip() and not r.startswit
 setup(
     name="docgen-ai",
     version="0.1.0",
-    author="Your Name",
-    author_email="your-email@example.com",
+    author="looklee",
+    author_email="47183@users.noreply.github.com",
     description="从代码库自动生成技术文档的 AI 工具",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/your-username/docgen-ai",
+    url="https://github.com/looklee/docgen-ai",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 3 - Alpha",
